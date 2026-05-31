@@ -18,3 +18,13 @@ bindings/python/.deps/swig_python_wrap.Tpcc
 # Vim swap files
 *.swp
 .tramp_history
+
+# Exclude heavy HDF5 files, error flags, logs, and run PIDs
+out/
+log/
+*.h5
+*.h5.error
+*.log
+run_*.pid
+__pycache__/
+
